@@ -1,6 +1,6 @@
 # Classificação de espécies no Palmer Penguins
 
-**Integrantes:** [preencher com os nomes completos]
+**Integrantes:** João Henrique Pinheiro Nogueira 
 
 Este projeto estima a espécie de um pinguim a partir do comprimento e da profundidade do bico.
 
